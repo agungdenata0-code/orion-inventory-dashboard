@@ -173,6 +173,14 @@ const OrionRiwayat = {
       });
     }
 
+    const amountInput = document.getElementById('mutasiAmount');
+    if (amountInput) {
+      amountInput.addEventListener('input', (e) => {
+        const digits = e.target.value.replace(/\D/g, '');
+        e.target.value = digits ? Number(digits).toLocaleString('id-ID') : '';
+      });
+    }
+
     
     document.querySelectorAll('.riwayat-kpi-card').forEach((card) => {
       card.addEventListener('click', () => {
@@ -249,6 +257,7 @@ const OrionRiwayat = {
     });
   },
 
+
   initCarousel() {
     const scrollTrack = document.getElementById('riwayatChartsScrollTrack');
     const btnLeft = document.getElementById('btnScrollRiwayatLeft');
@@ -310,9 +319,10 @@ const OrionRiwayat = {
     const arah = document.getElementById('mutasiDirection')?.value || 'KELUAR';
     const status = document.getElementById('mutasiStatus')?.value || 'Lunas';
     const pihak = (document.getElementById('mutasiParty')?.value || '').trim();
-    const nominal = Math.max(0, Number(document.getElementById('mutasiAmount')?.value) || 0);
     const metode = document.getElementById('mutasiMethod')?.value || 'Transfer Bank';
     const keterangan = (document.getElementById('mutasiNote')?.value || '').trim();
+    const rawAmount = String(document.getElementById('mutasiAmount')?.value || '').replace(/\D/g, '');
+    const nominal = Math.max(0, Number(rawAmount) || 0);
 
     if (!pihak || nominal <= 0) return;
 
