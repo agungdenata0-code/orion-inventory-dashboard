@@ -14,7 +14,7 @@
 
 Pelaku Usaha Mikro, Kecil, dan Menengah (UMKM) di sektor ritel maupun F&B sering menghadapi kendala pencatatan persediaan yang terpisah antara transaksi kasir, pemesanan barang ke pemasok, dan kondisi stok fisik di gudang. Ketidaksinkronan ini kerap memicu kehabisan stok mendadak, selisih pencatatan arus kas, hingga beban biaya operasional yang tinggi apabila harus berlangganan sistem ERP atau POS berbasis *cloud server*.
 
-**Orion** hadir sebagai solusi aplikasi web *Single Page Application* (SPA) berbasis *offline-first* yang dirancang khusus untuk pemilik usaha (*owner*), staf kasir, dan pengelola gudang UMKM. Aplikasi ini menyatukan Dashboard Analisis Real-Time, Katalog Produk, Kasir Penjualan (POS), Purchase Order (PO) dengan fitur *Smart Restock*, Monitoring Stok, Audit *Stock Opname*, Log Arus Kas, serta **Orion Asisten AI** dalam satu antarmuka terpadu yang cepat, responsif, dan tanpa biaya operasional server.
+**Orion** hadir sebagai solusi aplikasi web *Single Page Application* (SPA) berbasis *offline-first* yang dirancang khusus untuk pemilik usaha (*owner*). Aplikasi ini menyatukan Dashboard Analisis Real-Time, Katalog Produk, Kasir Penjualan (POS), Purchase Order (PO) dengan fitur *Smart Restock*, Monitoring Stok, Audit *Stock Opname*, Log Arus Kas, serta **Orion Asisten AI** dalam satu antarmuka terpadu yang cepat, responsif, dan tanpa biaya operasional server.
 
 ## 2. Kategori Studi Kasus
 
@@ -30,14 +30,14 @@ Pilih **satu** kategori yang sesuai:
 
 | No. | Fitur | Peran pengguna | Keterangan |
 | --- | --- | --- | --- |
-| 1 | Navigasi SPA Multi-Modul | Owner, Kasir & Staf Gudang | Perpindahan instan antar-7 halaman utama (Dashboard, Produk, Penjualan, Pembelian, Stok, Riwayat Transaksi, Stock Opname) melalui sidebar kolapsibel (`Ctrl+B`), *bottom navigation* mobile, dan *mobile drawer*. |
-| 2 | Pencarian Global & Penyaringan Cepat | Owner, Kasir & Staf Gudang | Pencarian lintas modul dengan pintasan papan ketik (`Ctrl/Cmd + F`), filter kategori/status/channel, serta kartu KPI interaktif yang berfungsi sebagai tombol filter sekali klik. |
+| 1 | Navigasi SPA Multi-Modul | Owner | Perpindahan instan antar-7 halaman utama (Dashboard, Produk, Penjualan, Pembelian, Stok, Riwayat Transaksi, Stock Opname) melalui sidebar kolapsibel (`Ctrl+B`), *bottom navigation* mobile, dan *mobile drawer*. |
+| 2 | Pencarian Global & Penyaringan Cepat | Owner | Pencarian lintas modul dengan pintasan papan ketik (`Ctrl/Cmd + F`), filter kategori/status/channel, serta kartu KPI interaktif yang berfungsi sebagai tombol filter sekali klik. |
 | 3 | Dashboard Analisis Real-Time | Owner | Visualisasi KPI bisnis dinamis, grafik tren barang masuk vs retur (6 & 12 bulan) dengan kartu detail interaktif, segmen pembeli, donat ulasan pelanggan, performa channel, serta *heatmap* jam ramai transaksi. |
-| 4 | Kasir Penjualan (POS) & Invoice | Kasir & Owner | Pencatatan transaksi penjualan multi-channel dan multi-metode bayar dengan pemotongan stok gudang otomatis, pelunasan tagihan tempo, pembatalan dengan pengembalian stok otomatis, serta salin struk digital. |
-| 5 | Pembelian (PO) & Smart Restock | Owner & Staf Gudang | Pengelolaan Purchase Order ke supplier, fitur *Isi Otomatis Stok Menipis*, pelacakan pengiriman, dan penambahan stok gudang otomatis saat barang dikonfirmasi *Diterima*. |
-| 6 | Monitoring Stok & Stock Opname | Staf Gudang & Owner | Pemantauan status stok (*Perlu Restock*, *Ideal*, *Berlebih*) dengan tombol *Isi Ideal Semua*, serta lembar kerja audit fisik *Stock Opname* untuk mencocokkan stok sistem dengan fisik lapangan dan menerbitkan Berita Acara. |
+| 4 | Kasir Penjualan (POS) & Invoice | Owner | Pencatatan transaksi penjualan multi-channel dan multi-metode bayar dengan pemotongan stok gudang otomatis, pelunasan tagihan tempo, pembatalan dengan pengembalian stok otomatis, serta salin struk digital. |
+| 5 | Pembelian (PO) & Smart Restock | Owner | Pengelolaan Purchase Order ke supplier, fitur *Isi Otomatis Stok Menipis*, pelacakan pengiriman, dan penambahan stok gudang otomatis saat barang dikonfirmasi *Diterima*. |
+| 6 | Monitoring Stok & Stock Opname | Owner | Pemantauan status stok (*Perlu Restock*, *Ideal*, *Berlebih*) dengan tombol *Isi Ideal Semua*, serta lembar kerja audit fisik *Stock Opname* untuk mencocokkan stok sistem dengan fisik lapangan dan menerbitkan Berita Acara. |
 | 7 | Riwayat Transaksi & Arus Kas | Owner | Buku besar terpadu yang merekam pemasukan penjualan, pengeluaran PO, serta pencatatan mutasi operasional manual lengkap dengan grafik perbandingan arus kas. |
-| 8 | Orion Asisten AI & Utilitas Data | Owner & Kasir | Asisten interaktif untuk mengecek stok kritis, ringkasan omzet, dan menyusun draf penagihan WhatsApp; pengalih bahasa ID/EN; serta Backup/Restore JSON dan Export CSV. |
+| 8 | Orion Asisten AI & Utilitas Data | Owner | Asisten interaktif untuk mengecek stok kritis, ringkasan omzet, dan menyusun draf penagihan WhatsApp; pengalih bahasa ID/EN; serta Backup/Restore JSON dan Export CSV. |
 
 ## 4. Teknologi yang Digunakan
 
@@ -47,11 +47,11 @@ Pilih **satu** kategori yang sesuai:
 
 ## 5. Alur Pengguna
 
-1. **Pemantauan Performa Bisnis (Dashboard):** Pengguna membuka halaman utama untuk memantau ringkasan KPI pelanggan, transaksi, kunjungan, dan produk terjual. Pengguna dapat mengeklik batang grafik *Tren Pertumbuhan* untuk melihat rincian masuk vs retur per bulan, mengganti periode waktu, atau memeriksa tabel performa channel dan jam ramai transaksi.
-2. **Transaksi Kasir & Pembaruan Stok Otomatis (Penjualan):** Kasir membuka menu **Penjualan**, mengeklik **Buat Penjualan**, mengisi data pelanggan, channel, metode pembayaran, serta memilih produk ke keranjang. Saat disimpan, sistem otomatis memotong stok produk di gudang, memperbarui grafik omzet, dan mencatat pemasukan pada **Riwayat Transaksi**.
-3. **Pengadaan Barang & Restock Otomatis (Pembelian):** Saat peringatan stok menipis muncul di notifikasi maupun banner halaman, pengguna membuka menu **Pembelian**, mengeklik **Buat PO Baru**, menggunakan tombol **Isi Otomatis Stok Menipis**, lalu menerbitkan PO. Ketika barang tiba dan pengguna mengeklik **Terima & +Stok**, jumlah stok gudang otomatis bertambah sesuai kuantitas PO.
-4. **Audit Fisik & Konsultasi AI (Stock Opname & Orion Asisten):** Staf gudang mencocokkan angka stok fisik pada menu **Stock Opname** dan menyimpan Berita Acara penyesuaian stok. Pengguna juga dapat mengeklik tombol mengambang **Tanya Orion** kapan saja untuk menanyakan stok kritis, ringkasan omzet, atau membuat draf pesan penagihan WhatsApp.
-
+1. **Pemantauan Performa Bisnis (Dashboard):** Owner membuka halaman utama untuk memantau ringkasan KPI pelanggan, transaksi, kunjungan, dan produk terjual. Owner dapat mengeklik batang grafik *Tren Pertumbuhan* untuk melihat rincian masuk vs retur per bulan, mengganti periode waktu, atau memeriksa tabel performa channel dan jam ramai transaksi.
+2. **Transaksi Kasir & Pembaruan Stok Otomatis (Penjualan):** Owner membuka menu **Penjualan**, mengeklik **Buat Penjualan**, mengisi data pelanggan, channel, metode pembayaran, serta memilih produk ke keranjang. Saat disimpan, sistem otomatis memotong stok produk di gudang, memperbarui grafik omzet, dan mencatat pemasukan pada **Riwayat Transaksi**.
+3. **Pengadaan Barang & Restock Otomatis (Pembelian):** Saat peringatan stok menipis muncul di notifikasi maupun banner halaman, Owner membuka menu **Pembelian**, mengeklik **Buat PO Baru**, menggunakan tombol **Isi Otomatis Stok Menipis**, lalu menerbitkan PO. Ketika barang tiba dan Owner mengeklik **Terima & +Stok**, jumlah stok gudang otomatis bertambah sesuai kuantitas PO.
+4. **Audit Fisik & Konsultasi AI (Stock Opname & Orion Asisten):** Owner mencocokkan angka stok fisik pada menu **Stock Opname** dan menyimpan Berita Acara penyesuaian stok. Owner juga dapat mengeklik tombol mengambang **Tanya Orion** kapan saja untuk menanyakan stok kritis, ringkasan omzet, atau membuat draf pesan penagihan WhatsApp.
+   
 ## 6. Menjalankan Karya
 
 Aplikasi ini dibangun menggunakan arsitektur *client-side* murni tanpa proses *build* sehingga dapat langsung dijalankan baik secara daring maupun lokal:
