@@ -2059,10 +2059,12 @@
                 <label class="form-label small fw-semibold mb-1" data-modal-i18n="mutasi.partyLabel">Pihak / Penerima / Sumber *</label>
                 <input type="text" class="form-control rounded-3" id="mutasiParty" placeholder="Contoh: PLN / Sewa Ruko / Investor" data-modal-i18n-placeholder="mutasi.partyPh" required />
               </div>
+              
               <div class="col-6">
                 <label class="form-label small fw-semibold mb-1" data-modal-i18n="mutasi.amountLabel">Nominal (Rp) *</label>
-                <input type="number" class="form-control rounded-3 fw-bold" id="mutasiAmount" min="100" step="500" placeholder="350000" required />
+                <input type="text" inputmode="numeric" class="form-control rounded-3 fw-bold" id="mutasiAmount" placeholder="35.000" autocomplete="off" required />
               </div>
+
               <div class="col-6">
                 <label class="form-label small fw-semibold mb-1" data-modal-i18n="mutasi.methodLabel">Metode Pembayaran</label>
                 <select class="form-select rounded-3" id="mutasiMethod">
