@@ -19,9 +19,23 @@ const OrionPembelian = {
   },
 
   getCatalogProducts() {
-    if (window.OrionProduk && Array.isArray(window.OrionProduk.products) && window.OrionProduk.products.length) {
-      return window.OrionProduk.products;
+    const catalog =
+      typeof OrionProduk !== 'undefined' && Array.isArray(OrionProduk.products)
+        ? OrionProduk.products
+        : window.OrionProduk && Array.isArray(window.OrionProduk.products)
+        ? window.OrionProduk.products
+        : null;
+
+    if (catalog && catalog.length) {
+      return catalog;
     }
+
+    try {
+      const saved = localStorage.getItem('orion_katalog_produk_v2');
+      const parsed = saved ? JSON.parse(saved) : null;
+      if (Array.isArray(parsed) && parsed.length) return parsed;
+    } catch (_) {}
+
     return [
       { id: 1, nama: 'Kopi Arabika Gayo 250g', sku: 'ORN-001', kategori: 'Minuman', harga: 85000, stok: 142 },
       { id: 2, nama: 'Matcha Latte Ceremonial 100g', sku: 'ORN-002', kategori: 'Minuman', harga: 135000, stok: 14 },
@@ -765,10 +779,14 @@ const OrionPembelian = {
   },
 
   applyStockAddition(items) {
-    if (!window.OrionProduk || !Array.isArray(window.OrionProduk.products)) return;
+    const prodRef =
+      typeof OrionProduk !== 'undefined' && Array.isArray(OrionProduk.products)
+        ? OrionProduk
+        : window.OrionProduk;
+    if (!prodRef || !Array.isArray(prodRef.products)) return;
 
     items.forEach((it) => {
-      const prod = window.OrionProduk.products.find(
+      const prod = prodRef.products.find(
         (p) => p.sku.toLowerCase() === it.sku.toLowerCase() || p.nama.toLowerCase() === it.nama.toLowerCase()
       );
       if (prod) {
@@ -776,17 +794,17 @@ const OrionPembelian = {
       }
     });
 
-    if (typeof window.OrionProduk.saveProducts === 'function') {
-      window.OrionProduk.saveProducts();
+    if (typeof prodRef.saveProducts === 'function') {
+      prodRef.saveProducts();
     } else {
       try {
-        localStorage.setItem('orion_katalog_produk_v2', JSON.stringify(window.OrionProduk.products));
+        localStorage.setItem('orion_katalog_produk_v2', JSON.stringify(prodRef.products));
       } catch (_) {}
     }
 
-    if (typeof window.OrionProduk.renderAll === 'function') window.OrionProduk.renderAll();
-    if (window.OrionStok && typeof window.OrionStok.render === 'function') window.OrionStok.render();
-    if (window.OrionOpname && typeof window.OrionOpname.render === 'function') window.OrionOpname.render();
+    if (typeof prodRef.renderAll === 'function') prodRef.renderAll();
+    if (typeof OrionStok !== 'undefined' && typeof OrionStok.render === 'function') OrionStok.render();
+    if (typeof OrionOpname !== 'undefined' && typeof OrionOpname.render === 'function') OrionOpname.render();
   },
   
   receivePoGoods(poId) {

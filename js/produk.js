@@ -199,6 +199,9 @@ const OrionProduk = {
       if (typeof OrionOpname !== 'undefined' && typeof OrionOpname.render === 'function') {
         OrionOpname.render();
       }
+      if (typeof OrionPembelian !== 'undefined' && typeof OrionPembelian.renderAll === 'function') {
+        OrionPembelian.renderAll();
+      }
     } catch (e) {
       OrionNav.showToast(
         this.isEn()
@@ -573,3 +576,5 @@ const OrionProduk = {
     );
   }
 };
+
+window.OrionProduk = OrionProduk;
