@@ -77,8 +77,8 @@ Aplikasi ini dibangun menggunakan arsitektur *client-side* murni tanpa proses *b
 
 - **Website yang sudah di-deploy:** https://orion-website-ku.vercel.app/
 - **Repository source code:** https://github.com/agungsyhig-UR/orion-inventory-dashboard
-- **Video demo (maksimal 3 menit):** [https://...]
-- **Dokumen ringkasan PDF (3 sampai 5 halaman):** [Tautan atau nama file PDF]
+- **Video demo (maksimal 3 menit):** https://youtu.be/FYGLmaHfREs?si=blpZ4H9fQuziD9_4
+- **Dokumen ringkasan PDF (3 sampai 5 halaman):** https://docs.google.com/document/d/11VDDFKxgkQBFsFzQklXyz_IVE77tf83bOCMA6vPDDsY/edit?usp=sharing
 
 Pastikan seluruh tautan dapat diakses oleh dewan juri selama penjurian.
 
